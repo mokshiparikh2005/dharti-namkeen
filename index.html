@@ -1,0 +1,552 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dharti Namkeen — Fresh Sweets, Crispy Snacks &amp; Gift Boxes</title>
+  <meta name="description" content="Dharti Sweets &amp; Namkeen: crispy namkeen, pure-ghee mithai and festive gift boxes.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="images/logo.png">
+  
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .hero-wave-bg {
+      background-image: radial-gradient(circle at 80% 70%, rgba(255, 255, 255, 0.08) 0%, transparent 45%),
+                        radial-gradient(circle at 15% 85%, rgba(0, 0, 0, 0.08) 0%, transparent 40%);
+    }
+    :root{color-scheme:light} html{scroll-behavior:smooth;scroll-padding-top:88px} body{overflow-x:clip}
+    #product-grid,.filter-chip{scroll-margin-top:88px}
+    .filter-chip{background:#FFF0EF;color:#281716;min-height:40px} .filter-chip:hover{background:#FFE2DF} .filter-chip[aria-pressed=true]{background:#D9232E;color:#fff}
+    .step{width:36px;height:36px;border-radius:99px;background:#FFE2DF;color:#281716;display:inline-flex;align-items:center;justify-content:center;flex:none} .step:hover{background:#FABC33}
+    .btn-red,.btn-gold{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:8px 24px;border-radius:99px;font:700 14px/20px "Plus Jakarta Sans",sans-serif;transition:background .15s}
+    .btn-red{background:#D9232E;color:#fff}.btn-red:hover{background:#B3001B}.btn-gold{background:#FABC33;color:#261900}.btn-gold:hover{background:#5C3422;color:#fff}
+    .btn-red:disabled,.btn-gold:disabled{background:#FBDBD8;color:#5C403D;cursor:not-allowed}
+    .pick{background:#FFF0EF;color:#281716;box-shadow:inset 0 0 0 1px #E5BDBA}.pick:hover{background:#FFE2DF}.pick[aria-pressed=true]{background:#5C3422;color:#fff;box-shadow:none}
+    .fld{width:100%;border:1px solid #916F6C;border-radius:12px;padding:10px 16px;font-size:16px;color:#281716;background:#fff}.fld:focus{border-color:#D9232E;box-shadow:0 0 0 1px #D9232E}.fld[aria-invalid=true]{border-color:#BA1A1A}
+    .err{color:#BA1A1A;font-size:13px;min-height:0}.lbl{font:600 14px/20px "Plus Jakarta Sans",sans-serif;display:flex;flex-direction:column;gap:4px}
+    .line::before{content:"";position:absolute;left:19px;top:40px;bottom:0;width:2px;background:#FFE2DF}.line.done::before{background:#D9232E}
+    :focus-visible{outline:2px solid #5C3422;outline-offset:2px}.bg-light-primary-container :focus-visible,.bg-cocoa-brown :focus-visible{outline-color:#FABC33}
+    @media(max-width:640px){.add{min-height:44px;padding-inline:20px}.step{width:40px;height:40px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+    .story-wall{background:radial-gradient(circle at 15% 20%,#FFF8F7,#FFE2DF 85%)}
+    .frame{padding:10px;border-radius:6px;background:linear-gradient(135deg,#8A5236,#5C3422 45%,#7A452D 60%,#4B2716);box-shadow:0 14px 24px -10px rgba(75,39,22,.55),inset 0 0 0 2px #FABC33}
+    .frame-in{padding:3px;background:#FABC33;overflow:hidden}.frame img{filter:grayscale(1) contrast(1.05);transition:filter .3s}.frame[aria-pressed=true] img,.frame:hover img{filter:none}
+    .spot{width:44px;height:44px;border-radius:99px;background:#FABC33;color:#261900;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 6px rgba(75,39,22,.35);transition:background .15s,color .15s}
+    .spot .material-symbols-outlined{transition:transform .2s}.frame[aria-pressed=true] .spot{background:#D9232E;color:#fff}
+    #slide-track{scrollbar-width:none}#slide-track::-webkit-scrollbar{display:none}
+    header nav a[aria-current=page],#mobile-nav a[aria-current=page]{color:#FABC33;text-decoration:underline;text-underline-offset:8px;text-decoration-thickness:2px}
+    .hs{grid-area:1/1;opacity:0;visibility:hidden;transition:opacity .7s,visibility .7s}.hs.on{opacity:1;visibility:visible}
+    .hs>div{min-height:100%}.hs.on .ht>*{animation:rise .7s .1s both cubic-bezier(.2,0,0,1)}.hs.on .ht>:nth-child(2){animation-delay:.22s}.hs.on .ht>:nth-child(3){animation-delay:.34s}.hs.on img{animation:zoom 7s both ease-out}
+    @keyframes rise{from{opacity:0;transform:translateY(24px)}}@keyframes zoom{from{transform:scale(1.12)}}@keyframes fill{from{transform:scaleX(0)}}
+    .btn-line{display:inline-flex;align-items:center;min-height:48px;padding:8px 24px;border-radius:99px;border:1px solid #fff;font:700 14px/20px "Plus Jakarta Sans",sans-serif;transition:background .15s,color .15s}.btn-line:hover{background:#fff;color:#281716}
+    .hbtn{width:44px;height:44px;border-radius:99px;background:rgba(0,0,0,.28);color:#fff;display:flex;align-items:center;justify-content:center}.hbtn:hover{background:#FABC33;color:#261900}
+    .dot{height:44px;padding:0 4px;display:flex;align-items:center}.dot span{display:block;width:14px;height:6px;border-radius:9px;background:rgba(255,255,255,.45);overflow:hidden;transition:width .3s}.dot i{display:none;height:100%;background:#FABC33;transform-origin:left}
+    .dot[aria-current=true] span{width:44px}.dot[aria-current=true] i{display:block;animation:fill 6s linear}
+    #hero.stop .dot i,body[style*=hidden] .dot i{animation-play-state:paused}@media(hover:hover){#hero:hover .dot i{animation-play-state:paused}}
+    .shine{position:relative;overflow:hidden}.shine::after{content:"";position:absolute;inset:0;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.65),transparent);transform:translateX(-150%) skewX(-15deg);animation:shine 5s 1.5s infinite}@keyframes shine{0%{transform:translateX(-150%) skewX(-15deg)}22%,100%{transform:translateX(380%) skewX(-15deg)}}
+    .rv{opacity:0;transform:translateY(32px);transition:opacity .6s,transform .6s cubic-bezier(.2,0,0,1)}.rv.in{opacity:1;transform:none}
+    @media(hover:hover){.product-card{transition:transform .2s,box-shadow .2s,background .15s!important}.product-card:hover{transform:translateY(-6px);box-shadow:0 18px 28px -16px rgba(75,39,22,.4)}}
+    .cr{background:#FFE4A6;color:#261900}.cr:hover{background:#fff}.cr[aria-pressed=true]{background:#5C3422;color:#fff}
+    @media(prefers-reduced-motion:reduce){.shine::after{display:none}}
+  </style>
+</head>
+<body class="min-h-screen bg-light-background text-light-on-background font-body antialiased">
+
+  <!-- HERO & TOP NAVIGATION BAND -->
+  <div class="bg-cocoa-brown text-crisp-white"><div class="max-w-6xl mx-auto px-gutter-md min-h-[44px] flex flex-wrap items-center justify-center gap-x-gutter-md text-body-md"><span>10% off with code <strong>DHARTI10</strong></span><button type="button" id="offer-btn" data-act="offer" class="min-h-[44px] px-gutter-xs font-label text-label-lg text-saffron-gold underline underline-offset-4">Apply offer</button><span class="hidden sm:inline">Free delivery on orders of ₹999 or more</span></div></div>
+  <div class="sticky top-0 z-40 bg-light-primary-container text-light-on-primary-container">
+    <header class="max-w-6xl mx-auto px-gutter-md sm:px-gutter-lg py-gutter-sm flex items-center justify-between gap-gutter-sm">
+      <!-- Brand Mark -->
+      <a href="#top" class="shrink-0 rounded-lg bg-crisp-white px-gutter-sm py-gutter-xs"><img src="images/logo.png" width="278" height="181" alt="Dharti Sweets &amp; Namkeen, home" class="h-14 lg:h-16 w-auto"></a>
+
+      <!-- Primary Site Navigation -->
+      <nav aria-label="Primary" class="hidden lg:flex items-center gap-gutter-lg">
+        <a href="#namkeen" class="font-label text-label-lg text-light-on-primary-container hover:text-saffron-gold transition-colors duration-state-change">Namkeen</a>
+        <a href="#sweets" class="font-label text-label-lg text-light-on-primary-container hover:text-saffron-gold transition-colors duration-state-change">Sweets</a>
+        <a href="#gift-boxes" class="font-label text-label-lg text-light-on-primary-container hover:text-saffron-gold transition-colors duration-state-change">Gift Boxes</a>
+        <button type="button" data-act="bulk" class="font-label text-label-lg hover:text-saffron-gold transition-colors duration-state-change">Bulk Orders</button>
+        <a href="#track" class="font-label text-label-lg hover:text-saffron-gold transition-colors duration-state-change">Track Order</a>
+        <button type="button" data-act="dist" class="h-10 px-gutter-md rounded-full border border-crisp-white font-label text-label-lg hover:bg-crisp-white hover:text-on-crisp-white transition-colors duration-state-change">Distributorship</button>
+      </nav>
+
+      <!-- Global Utility Actions -->
+      <div class="flex items-center gap-gutter-sm">
+        <button type="button" data-act="search" aria-label="Search snacks and sweets" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-primary text-light-on-primary transition-colors duration-state-change hover:bg-saffron-gold hover:text-on-saffron-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron-gold">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">search</span>
+        </button>
+
+        <button type="button" data-act="cart" aria-label="Open shopping cart" class="inline-flex items-center gap-gutter-xs px-gutter-md h-10 rounded-full bg-saffron-gold text-on-saffron-gold font-label text-label-lg transition-colors duration-state-change hover:bg-crisp-white hover:text-on-crisp-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-crisp-white">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+          <span id="cart-count" class="tabular-nums">0</span>
+        </button>
+        <button type="button" id="menu-btn" data-act="menu" aria-label="Menu" aria-expanded="false" aria-controls="mobile-nav" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-primary"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span></button>
+      </div>
+    </header>
+
+    <nav id="mobile-nav" hidden aria-label="Mobile" class="lg:hidden px-gutter-lg pb-gutter-sm flex flex-col">
+      <a href="#namkeen" class="py-gutter-md text-left font-label text-label-lg border-t border-crisp-white/20">Namkeen</a><a href="#sweets" class="py-gutter-md text-left font-label text-label-lg border-t border-crisp-white/20">Sweets</a><a href="#gift-boxes" class="py-gutter-md text-left font-label text-label-lg border-t border-crisp-white/20">Gift Boxes</a><button type="button" data-act="bulk" class="py-gutter-md text-left font-label text-label-lg border-t border-crisp-white/20">Bulk Orders</button><a href="#track" class="py-gutter-md text-left font-label text-label-lg border-t border-crisp-white/20">Track Order</a><button type="button" data-act="dist" class="py-gutter-md text-left font-label text-label-lg border-t border-crisp-white/20">Distributorship</button>
+    </nav>
+    <!-- Collapsible Search Bar -->
+    <div id="search-bar" hidden class="max-w-6xl mx-auto px-gutter-lg pb-gutter-md">
+      <form id="search-form" class="flex items-center gap-gutter-sm bg-crisp-white text-on-crisp-white rounded-full px-gutter-md py-gutter-xs max-w-md ml-auto">
+        <span class="material-symbols-outlined text-light-on-surface-variant text-title-md" aria-hidden="true">search</span>
+        <input id="search-input" type="search" placeholder="Search bhujia, kaju katli, laddoo..." aria-label="Search products" class="w-full border-none bg-transparent text-body-lg text-light-on-surface placeholder-light-on-surface-variant focus:ring-0 py-gutter-xs">
+      </form>
+    </div>
+
+  </div>
+
+  <div id="view-home">
+  <div class="relative bg-light-primary-container text-light-on-primary-container hero-wave-bg">
+    <div id="hero" role="region" aria-roledescription="carousel" aria-label="Highlights" class="relative grid overflow-hidden">
+      <div class="hs hero-wave-bg on" style="background-color:#D9232E" role="group" aria-roledescription="slide" aria-label="1 of 4">
+        <div class="max-w-6xl mx-auto px-gutter-lg pt-gutter-lg pb-28 grid grid-cols-1 lg:grid-cols-2 gap-gutter-xl items-center">
+          <div class="ht flex flex-col items-start gap-gutter-md"><h1 class="font-headline text-display-lg-mobile lg:text-display-lg text-balance">The Best Crunch &amp; Sweets For You</h1><p class="text-body-lg max-w-prose text-pretty">From crisp Bikaneri Bhujia and masala cashews to pure-ghee Kaju Katli and festive gift hampers — crafted fresh daily for every craving.</p>
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs"><a href="#catalog" class="btn-gold shine">Shop Varieties <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span></a><a href="#gift-builder" class="btn-line">Build a Gift Box</a></div></div>
+          <div class="rounded-2xl overflow-hidden"><img src="images/hero.webp" alt="" class="w-full h-64 sm:h-80 lg:h-96 object-cover" ></div>
+        </div>
+      </div>
+      <div class="hs hero-wave-bg " style="background-color:#5C3422" role="group" aria-roledescription="slide" aria-label="2 of 4">
+        <div class="max-w-6xl mx-auto px-gutter-lg pt-gutter-lg pb-28 grid grid-cols-1 lg:grid-cols-2 gap-gutter-xl items-center">
+          <div class="ht flex flex-col items-start gap-gutter-md"><h2 class="font-headline text-display-lg-mobile lg:text-display-lg text-balance">Chai is ready. Where is the namkeen?</h2><p class="text-body-lg max-w-prose text-pretty">Bhujia, spicy sev and masala kaju. One bowl on the table is never enough.</p>
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs"><a href="#namkeen" class="btn-gold shine">Shop Namkeen <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span></a><a href="#catalog" class="btn-line">See best sellers</a></div></div>
+          <div class="rounded-2xl overflow-hidden"><img src="images/tea-time.webp" alt="" class="w-full h-64 sm:h-80 lg:h-96 object-cover" loading="lazy"></div>
+        </div>
+      </div>
+      <div class="hs hero-wave-bg " style="background-color:#8F0016" role="group" aria-roledescription="slide" aria-label="3 of 4">
+        <div class="max-w-6xl mx-auto px-gutter-lg pt-gutter-lg pb-28 grid grid-cols-1 lg:grid-cols-2 gap-gutter-xl items-center">
+          <div class="ht flex flex-col items-start gap-gutter-md"><h2 class="font-headline text-display-lg-mobile lg:text-display-lg text-balance">Mithai that brings everyone together</h2><p class="text-body-lg max-w-prose text-pretty">Kaju Katli and laddoo in pure desi ghee, for festivals, good news and quiet Sundays.</p>
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs"><a href="#sweets" class="btn-gold shine">Shop Sweets <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span></a><a href="#catalog" class="btn-line">See best sellers</a></div></div>
+          <div class="rounded-2xl overflow-hidden"><img src="images/festive-family.webp" alt="" class="w-full h-64 sm:h-80 lg:h-96 object-cover" loading="lazy"></div>
+        </div>
+      </div>
+      <div class="hs hero-wave-bg " style="background-color:#A34316" role="group" aria-roledescription="slide" aria-label="4 of 4">
+        <div class="max-w-6xl mx-auto px-gutter-lg pt-gutter-lg pb-28 grid grid-cols-1 lg:grid-cols-2 gap-gutter-xl items-center">
+          <div class="ht flex flex-col items-start gap-gutter-md"><h2 class="font-headline text-display-lg-mobile lg:text-display-lg text-balance">Build a gift box they will remember</h2><p class="text-body-lg max-w-prose text-pretty">Choose the packs, pick a ribbon and add your own message. Boxes start at ₹899.</p>
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs"><a href="#gift-builder" class="btn-gold shine">Build Your Box <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span></a><a href="#gift-boxes" class="btn-line">See gift boxes</a></div></div>
+          <div class="rounded-2xl overflow-hidden"><img src="images/hamper-open.webp" alt="" class="w-full h-64 sm:h-80 lg:h-96 object-cover" loading="lazy"></div>
+        </div>
+      </div>
+      <div class="absolute bottom-9 inset-x-0 z-10 pointer-events-none"><div class="max-w-6xl mx-auto px-gutter-lg flex items-center justify-between"><div id="hero-dots" class="flex pointer-events-auto"><button type="button" data-act="hero" data-key="0" aria-label="Show slide 1" class="dot"><span><i></i></span></button><button type="button" data-act="hero" data-key="1" aria-label="Show slide 2" class="dot"><span><i></i></span></button><button type="button" data-act="hero" data-key="2" aria-label="Show slide 3" class="dot"><span><i></i></span></button><button type="button" data-act="hero" data-key="3" aria-label="Show slide 4" class="dot"><span><i></i></span></button></div><div class="flex gap-gutter-sm pointer-events-auto"><button type="button"  data-act="herostep" data-d="-1" aria-label="Previous slide" class="hbtn"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">chevron_left</span></button><button type="button" id="hero-pause" data-act="heropause"  aria-label="Pause slides" class="hbtn"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">pause</span></button><button type="button"  data-act="herostep" data-d="1" aria-label="Next slide" class="hbtn"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">chevron_right</span></button></div></div></div>
+    </div>
+
+    <!-- Floating Down-Arrow Anchor (Reference Signature) -->
+    <a href="#catalog" aria-label="Scroll to best sellers" class="absolute left-1/2 -translate-x-1/2 -bottom-6 w-12 h-12 rounded-full bg-light-primary-container text-light-on-primary-container border-4 border-light-background flex items-center justify-center transition-transform duration-state-change hover:translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron-gold">
+      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_downward</span>
+    </a>
+  </div>
+
+  <!-- MOVING PRODUCT SLIDER -->
+  <section id="slider" aria-label="Our products" class="pt-section">
+    <div class="max-w-6xl mx-auto px-gutter-lg pb-gutter-md flex items-center justify-between gap-gutter-md">
+      <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg">Fresh from our kitchen.</h2>
+      <div class="flex gap-gutter-sm shrink-0">
+        <button type="button" data-act="slide" data-d="-1" aria-label="Previous products" class="step"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">chevron_left</span></button>
+        <button type="button" id="slide-pause" data-act="slidepause" aria-label="Pause slider" class="step"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">pause</span></button>
+        <button type="button" data-act="slide" data-d="1" aria-label="Next products" class="step"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">chevron_right</span></button>
+      </div>
+    </div>
+    <div id="slide-track" class="flex overflow-x-auto py-gutter-sm"></div>
+  </section>
+
+  <!-- MAIN STOREFRONT CONTENT -->
+  <main class="max-w-6xl mx-auto px-gutter-lg py-section flex flex-col gap-section">
+
+    <!-- BEST SELLERS & VARIETIES CATALOG -->
+    <section id="catalog" class="flex flex-col gap-gutter-lg">
+      <div class="flex flex-wrap items-baseline justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">
+            Best sellers.
+          </h2>
+          <button type="button" data-filter="all" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary-container hover:underline">
+            <span>Shop all</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_circle_right</span>
+          </button>
+        </div>
+
+        <!-- Category Filter Chips -->
+        <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filter product varieties">
+          <button type="button" data-filter="all" aria-pressed="true" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full font-label text-label-md transition-colors duration-state-change">
+            <span>All Varieties</span>
+          </button>
+          <button type="button" data-filter="namkeen" aria-pressed="false" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full font-label text-label-md transition-colors duration-state-change">
+            <span>Crispy Namkeen</span>
+          </button>
+          <button type="button" data-filter="sweets" aria-pressed="false" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full font-label text-label-md transition-colors duration-state-change">
+            <span>Traditional Sweets</span>
+          </button>
+          <button type="button" data-filter="gifting" aria-pressed="false" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full font-label text-label-md transition-colors duration-state-change">
+            <span>Gift Boxes</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Product Grid + Featured "Create Your Own" Card -->
+      <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch"></div>
+    </section>
+
+    <!-- OUR STORY WALL -->
+    <section id="story" aria-label="Our story" class="story-wall mx-[calc(50%-50vw)] py-section">
+      <div class="max-w-6xl mx-auto px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-section items-center">
+        <div class="lg:col-span-6 flex flex-col items-start gap-gutter-lg">
+          <h2 class="font-headline text-display-lg-mobile lg:text-display-lg text-balance relative">From our kadhai to your chai time
+            <svg class="absolute -top-9 right-0 lg:right-auto lg:left-80 w-14 h-9" viewBox="0 0 56 36" fill="none" stroke="#D9232E" stroke-width="5" stroke-linecap="round" aria-hidden="true"><path d="M8 30c-5-6 4-9 0-16M27 28c-5-7 5-11 0-20M44 32c-3-6 7-8 5-15"/></svg></h2>
+          <p class="text-body-lg lg:text-[18px] lg:leading-[28px] text-light-on-surface-variant max-w-md">Good namkeen needs no shortcuts. Just fresh groundnut oil, pure desi ghee and hands that know when the crunch is right. This is what goes into every pack.</p>
+          <button type="button" data-act="story" class="btn-red">Read our story <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span></button>
+        </div>
+        <div class="lg:col-span-6 flex flex-col gap-gutter-xl min-w-0">
+          <div class="grid grid-cols-[3fr_2fr] gap-gutter-lg sm:gap-section items-center px-gutter-sm">
+            <div class="flex flex-col gap-gutter-xl">
+              <button type="button" data-act="frame" data-key="namkeen" aria-pressed="false" aria-label="The masala" class="frame relative block w-full "><span class="frame-in block"><img src="images/masala-kaju.webp" alt="" class="w-full aspect-[3/2] object-cover"></span><span class="spot absolute -top-5 left-1/2 -translate-x-1/2"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">add</span></span></button>
+              <button type="button" data-act="frame" data-key="mithai" aria-pressed="false" aria-label="The mithai" class="frame relative block w-full "><span class="frame-in block"><img src="images/laddoo.webp" alt="" class="w-full aspect-[3/2] object-cover"></span><span class="spot absolute top-1/2 -right-5 -translate-y-1/2"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">add</span></span></button>
+            </div>
+            <button type="button" data-act="frame" data-key="family" aria-pressed="false" aria-label="The family" class="frame relative block w-full "><span class="frame-in block"><img src="images/festive-family.webp" alt="" class="w-full aspect-[2/3] object-cover"></span><span class="spot absolute top-1/3 -right-5"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">add</span></span></button>
+          </div>
+          <div role="status" class="rounded-xl bg-crisp-white p-gutter-md min-h-[96px]"><p id="frame-title" class="font-title text-title-md"></p><p id="frame-text" class="text-body-md text-light-on-surface-variant pt-gutter-xs"></p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHAT ARE YOU CRAVING -->
+    <section id="crave" aria-label="Find your snack" class="rounded-2xl bg-saffron-gold text-on-saffron-gold p-gutter-lg lg:p-gutter-xl grid grid-cols-1 lg:grid-cols-2 gap-gutter-xl items-center">
+      <div class="flex flex-col gap-gutter-lg"><div><h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg">What are you craving?</h2><p class="text-body-lg pt-gutter-sm">Tell us your mood and we will pick for you.</p></div><div id="crave-btns" class="grid grid-cols-2 gap-gutter-sm"></div></div>
+      <div id="crave-pick" role="status" class="rounded-xl bg-crisp-white p-gutter-md"></div>
+    </section>
+
+    <!-- SPLIT STORY & GIFT/BULK FEATURE (Reference Signature) -->
+    <section id="gifting" class="grid grid-cols-1 lg:grid-cols-12 items-center gap-gutter-lg">
+      <div class="lg:col-span-7 rounded-2xl overflow-hidden bg-light-surface-container-low">
+        <img src="images/range.webp" alt="Colorful flat-lay of Dharti Namkeen snack pouches, chakli, and mithai boxes" class="w-full h-80 lg:h-96 object-cover">
+      </div>
+
+      <div class="lg:col-span-5 rounded-2xl bg-cocoa-brown text-on-cocoa-brown p-gutter-xl flex flex-col items-start gap-gutter-md lg:-ml-12 relative z-10">
+        <h2 class="font-headline text-headline-lg-mobile lg:text-headline-md text-on-cocoa-brown text-balance">
+          Not just any snacks.
+        </h2>
+        <p class="font-body text-body-md text-on-cocoa-brown text-pretty">
+          Every batch is fried in fresh groundnut oil or slow-cooked in pure desi ghee — never palm oil. Planning a wedding, festival, or corporate gifting? We pack custom bulk orders with your ribbon &amp; message.
+        </p>
+        <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-xs">
+          <button type="button" data-act="bulk" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-saffron-gold text-on-saffron-gold font-label text-label-lg transition-colors duration-state-change hover:bg-crisp-white hover:text-on-crisp-white">
+            <span>Order Gift &amp; Bulk</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TASTE THE GOOD STUFF — LIFESTYLE OCCASIONS (Reference Signature) -->
+    <section class="flex flex-col gap-gutter-lg">
+      <div class="flex items-center gap-gutter-md">
+        <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">
+          Taste the good stuff.
+        </h2>
+        <a href="#catalog" data-filter="all" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary-container hover:underline">
+          <span>Shop all</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_circle_right</span>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+        <!-- Lifestyle Card 1: Tea-Time Crunch -->
+        <article class="rounded-2xl overflow-hidden bg-light-surface-container-low flex flex-col">
+          <img src="images/tea-time.webp" alt="Friends enjoying namkeen with evening chai" class="w-full h-72 object-cover">
+          <div class="bg-cocoa-brown text-on-cocoa-brown p-gutter-lg flex flex-col items-start gap-gutter-sm -mt-6 rounded-t-2xl relative z-10 flex-1 justify-between">
+            <h3 class="font-headline text-title-lg text-on-cocoa-brown">Tea-Time Crunch</h3>
+            <a href="#namkeen" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-saffron-gold text-on-saffron-gold font-label text-label-md hover:bg-crisp-white hover:text-on-crisp-white transition-colors duration-state-change">
+              <span>Shop Namkeen</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Lifestyle Card 2: Festive Mithai -->
+        <article class="rounded-2xl overflow-hidden bg-light-surface-container-low flex flex-col">
+          <img src="images/festive-family.webp" alt="Family celebrating with traditional Indian sweets" class="w-full h-72 object-cover">
+          <div class="bg-light-primary-container text-light-on-primary-container p-gutter-lg flex flex-col items-start gap-gutter-sm -mt-6 rounded-t-2xl relative z-10 flex-1 justify-between">
+            <h3 class="font-headline text-title-lg text-light-on-primary-container">Festive Mithai</h3>
+            <a href="#sweets" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-saffron-gold text-on-saffron-gold font-label text-label-md hover:bg-crisp-white hover:text-on-crisp-white transition-colors duration-state-change">
+              <span>Shop Sweets</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Lifestyle Card 3: Party & Gifting -->
+        <article class="rounded-2xl overflow-hidden bg-light-surface-container-low flex flex-col">
+          <img src="images/party.webp" alt="Friends sharing spiced nuts and savory snacks" class="w-full h-72 object-cover">
+          <div class="bg-terracotta text-on-terracotta p-gutter-lg flex flex-col items-start gap-gutter-sm -mt-6 rounded-t-2xl relative z-10 flex-1 justify-between">
+            <h3 class="font-headline text-title-lg text-on-terracotta">Party &amp; Gifting</h3>
+            <a href="#gift-boxes" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-saffron-gold text-on-saffron-gold font-label text-label-md hover:bg-crisp-white hover:text-on-crisp-white transition-colors duration-state-change">
+              <span>Shop Hampers</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+  </div>
+  <!-- CATEGORY PAGES: Namkeen, Sweets, Gift Boxes (content is in app.js, CATS) -->
+  <main id="view-cat" hidden>
+    <div id="cat-banner" class="text-crisp-white">
+      <div class="max-w-6xl mx-auto px-gutter-lg py-gutter-xl lg:py-section grid grid-cols-1 md:grid-cols-2 gap-gutter-xl items-center">
+        <div class="flex flex-col items-start gap-gutter-md">
+          <a href="#top" class="inline-flex items-center gap-gutter-xs min-h-[44px] font-label text-label-lg hover:underline"><span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>Home</a>
+          <h1 id="cat-title" class="font-headline text-display-lg-mobile lg:text-display-lg"></h1>
+          <p id="cat-text" class="text-body-lg max-w-md"></p>
+        </div>
+        <img id="cat-img" alt="" class="w-full h-56 lg:h-80 object-cover rounded-2xl">
+      </div>
+    </div>
+    <div class="max-w-6xl mx-auto px-gutter-lg py-section flex flex-col gap-section">
+      <section id="cat-products" aria-label="Products"><p id="cat-count" class="font-label text-label-lg text-light-on-surface-variant pb-gutter-md"></p><div id="cat-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch"></div></section>
+      <section id="cat-bulk" class="rounded-2xl bg-cocoa-brown text-crisp-white p-gutter-xl flex flex-wrap items-center justify-between gap-gutter-lg"><div class="max-w-xl"><h2 class="font-headline text-headline-md">Need many boxes?</h2><p class="text-body-lg pt-gutter-sm">For weddings, festivals and offices, we pack bulk orders with your ribbon and message.</p></div><button type="button" data-act="bulk" class="btn-gold">Ask for a bulk quote</button></section>
+      <section id="cat-more" class="flex flex-col gap-gutter-lg"><h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg">See more.</h2><div id="cat-links" class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg"></div></section>
+    </div>
+  </main>
+
+  <!-- GIFT BOX BUILDER -->
+  <main id="view-gift" hidden class="max-w-6xl mx-auto px-gutter-lg py-gutter-xl lg:py-section">
+    <h1 class="font-headline text-headline-lg-mobile lg:text-headline-lg">Create your own box.</h1>
+    <p class="text-body-lg text-light-on-surface-variant pt-gutter-sm pb-gutter-xl">Choose a size, fill it with your favourites, then add a ribbon and message.</p>
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+      <section id="gb-left-col" class="lg:col-span-7 flex flex-col gap-gutter-xl min-w-0">
+        <div class="flex flex-col gap-gutter-md"><h2 class="font-title text-title-lg">Box size</h2><div id="gb-sizes" class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm"></div></div>
+        <div class="flex flex-col gap-gutter-md"><h2 class="font-title text-title-lg">Fill your box</h2><div id="gb-items" class="grid grid-cols-2 sm:grid-cols-3 gap-gutter-md"></div></div>
+        <div class="flex flex-col gap-gutter-md"><h2 class="font-title text-title-lg">Ribbon</h2><div id="gb-ribbons" class="flex flex-wrap gap-gutter-sm"></div></div>
+        <label class="lbl">Gift message (optional)<input id="gb-msg" maxlength="80" class="fld" placeholder="Happy Diwali from all of us"></label>
+      </section>
+      <section id="gb-right-col" class="lg:col-span-5 lg:sticky lg:top-24 rounded-2xl bg-light-primary-container text-crisp-white p-gutter-lg flex flex-col gap-gutter-md min-w-0">
+        <h2 class="font-headline text-headline-md">Your box</h2>
+        <p id="gb-left" role="status" class="font-label text-label-lg"></p>
+        <div id="gb-slots" class="grid grid-cols-4 gap-gutter-sm p-gutter-md rounded-xl bg-light-primary border-8"></div>
+        <p id="gb-card" class="rounded-lg bg-crisp-white text-light-on-surface text-center p-gutter-md text-body-lg break-words"></p>
+        <button type="button" id="gb-add" data-act="boxadd" class="btn-gold"></button>
+      </section>
+    </div>
+  </main>
+
+  <!-- CHECKOUT -->
+  <main id="view-checkout" hidden class="max-w-6xl mx-auto px-gutter-lg py-gutter-xl lg:py-section">
+    <h1 class="font-headline text-headline-lg-mobile lg:text-headline-lg pb-gutter-xl">Checkout.</h1>
+    <div id="co-empty" class="flex flex-col items-start gap-gutter-md"><p class="text-body-lg">Your cart is empty.</p><a href="#catalog" class="btn-red">Shop varieties</a></div>
+    <div id="co-form" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+      <form id="address-form" novalidate class="lg:col-span-7 flex flex-col gap-gutter-lg min-w-0">
+        <h2 class="font-title text-title-lg">Delivery address</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+          <label class="lbl">Full name<input id="co-name" autocomplete="name" aria-describedby="co-name-err" class="fld"><span id="co-name-err" class="err"></span></label>
+          <label class="lbl">Mobile number<input id="co-phone" type="tel" autocomplete="tel" aria-describedby="co-phone-err" class="fld"><span id="co-phone-err" class="err"></span></label>
+          <label class="lbl sm:col-span-2">Address<input id="co-address" autocomplete="street-address" aria-describedby="co-address-err" class="fld"><span id="co-address-err" class="err"></span></label>
+          <label class="lbl">City<input id="co-city" autocomplete="address-level2" aria-describedby="co-city-err" class="fld"><span id="co-city-err" class="err"></span></label>
+          <label class="lbl">PIN code<input id="co-pin" inputmode="numeric" maxlength="6" autocomplete="postal-code" aria-describedby="co-pin-err" class="fld"><span id="co-pin-err" class="err"></span></label>
+        </div>
+        <fieldset class="flex flex-col gap-gutter-sm"><legend class="font-title text-title-lg pb-gutter-md">Payment</legend>
+          <label class="flex items-center gap-gutter-md rounded-xl bg-light-surface-container-low px-gutter-md min-h-[52px] font-label text-label-lg"><input type="radio" id="pay-upi" name="pay" value="UPI" checked class="text-light-primary-container">UPI</label>
+          <label class="flex items-center gap-gutter-md rounded-xl bg-light-surface-container-low px-gutter-md min-h-[52px] font-label text-label-lg"><input type="radio" id="pay-bank" name="pay" value="Debit or credit card" class="text-light-primary-container">Debit or credit card</label>
+          <label class="flex items-center gap-gutter-md rounded-xl bg-light-surface-container-low px-gutter-md min-h-[52px] font-label text-label-lg"><input type="radio" id="pay-cod" name="pay" value="Cash on delivery" class="text-light-primary-container">Cash on delivery</label>
+          <p class="text-body-md text-light-on-surface-variant">This is a prototype, so no payment is taken.</p>
+        </fieldset>
+      </form>
+      <section id="co-summary" class="lg:col-span-5 rounded-2xl bg-light-surface-container-low p-gutter-lg flex flex-col gap-gutter-md min-w-0">
+        <h2 class="font-title text-title-lg">Order summary</h2>
+        <div id="co-items" class="flex flex-col gap-gutter-sm text-body-md"></div>
+        <button type="button" data-act="cart" class="self-start font-label text-label-lg text-light-primary underline min-h-[44px]">Edit cart</button>
+        <form id="coupon-form" class="flex gap-gutter-sm"><input id="co-code" aria-label="Offer code" placeholder="Offer code" class="fld uppercase placeholder:normal-case"><button class="btn-red">Apply</button></form>
+        <p class="text-body-md flex gap-gutter-md"><span id="co-code-note" role="status"></span><button type="button" id="co-remove" data-act="uncoupon" class="underline">Remove</button></p>
+        <div id="co-bill" class="flex flex-col gap-gutter-sm text-body-lg"></div>
+        <button type="submit" form="address-form" id="co-place" class="btn-gold"></button>
+      </section>
+    </div>
+  </main>
+
+  <!-- ORDER TRACKING -->
+  <main id="view-track" hidden class="max-w-6xl mx-auto px-gutter-lg py-gutter-xl lg:py-section">
+    <div class="flex flex-wrap items-end justify-between gap-gutter-lg pb-gutter-xl">
+      <h1 class="font-headline text-headline-lg-mobile lg:text-headline-lg">Track your order.</h1>
+      <form id="track-form" class="flex flex-wrap gap-gutter-sm"><input id="tr-input" aria-label="Order number" placeholder="Order number" class="fld !w-48"><button class="btn-red">Track</button><p id="tr-err" role="status" class="err w-full"></p></form>
+    </div>
+    <div id="tr-empty" class="flex flex-col items-start gap-gutter-md"><p class="text-body-lg">No orders yet. Place one and it will show here.</p><a href="#catalog" class="btn-red">Shop varieties</a></div>
+    <div id="tr-body" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+      <section id="tr-left-col" class="lg:col-span-7 min-w-0">
+        <h2 id="tr-id" class="font-headline text-headline-md text-light-primary-container"></h2><p id="tr-meta" class="text-body-md text-light-on-surface-variant pb-gutter-lg"></p>
+        <ol id="tr-steps"></ol>
+        <button type="button" id="tr-next" data-act="next" class="btn-red">Demo: move to next step</button>
+      </section>
+      <section id="tr-right-col" class="lg:col-span-5 rounded-2xl bg-light-surface-container-low p-gutter-lg flex flex-col gap-gutter-md min-w-0 text-body-md">
+        <h2 class="font-title text-title-lg">Order details</h2><div id="tr-items" class="flex flex-col gap-gutter-sm"></div><div id="tr-bill" class="flex flex-col gap-gutter-sm"></div>
+        <p class="font-title text-title-md">Delivering to</p><p id="tr-addr" class="break-words"></p><div id="tr-list" class="flex flex-col gap-gutter-sm"></div>
+      </section>
+    </div>
+  </main>
+
+
+  <!-- NEWSLETTER BAR (Reference Signature) -->
+  <section class="bg-cocoa-brown text-on-cocoa-brown py-gutter-xl">
+    <div class="max-w-6xl mx-auto px-gutter-lg flex flex-col md:flex-row items-center justify-between gap-gutter-lg">
+      <div class="flex items-center gap-gutter-md">
+        <span class="material-symbols-outlined shrink-0 text-headline-lg text-saffron-gold" aria-hidden="true">local_offer</span>
+        <h2 class="font-headline text-title-lg text-on-cocoa-brown text-balance">
+          Sign up to receive festive offers &amp; bulk discounts.
+        </h2>
+      </div>
+
+      <form id="newsletter-form" class="flex items-center bg-crisp-white rounded-full p-gutter-xs w-full md:w-96">
+        <input id="newsletter-email" type="email" aria-label="Email address" required placeholder="Your email address" class="w-full border-none bg-transparent text-body-md text-on-crisp-white placeholder-light-on-surface-variant px-gutter-md py-gutter-xs focus:ring-0">
+        <button type="submit" aria-label="Subscribe for offers" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-saffron-gold text-on-saffron-gold shrink-0 hover:bg-light-primary-container hover:text-light-on-primary-container transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+        </button>
+      </form>
+    </div>
+    <p id="newsletter-status" hidden class="max-w-6xl mx-auto px-gutter-lg pt-gutter-sm font-label text-label-md text-saffron-gold text-right">
+      Thanks! Your 10% festive welcome code is DHARTI10.
+    </p>
+  </section>
+
+  <!-- FOOTER (Reference Signature) -->
+  <footer class="bg-light-primary-container text-light-on-primary-container py-section">
+    <div class="max-w-6xl mx-auto px-gutter-lg grid grid-cols-1 md:grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-light-on-primary-container/20">
+      <div class="md:col-span-4 flex flex-col gap-gutter-md">
+        <div class="self-start rounded-xl bg-crisp-white p-gutter-md"><img src="images/logo.png" width="278" height="181" alt="Dharti Sweets &amp; Namkeen" class="h-28 w-auto"></div>
+        <p class="font-body text-body-md text-light-on-primary-container max-w-xs text-pretty">
+          Authentic Indian namkeen, roasted dry fruits, and pure-ghee mithai delivered fresh from our kitchen to yours.
+        </p>
+      </div>
+
+      <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+        <h3 class="font-title text-title-md text-light-on-primary-container">Shop</h3>
+        <a href="#namkeen" class="font-body text-body-md text-light-on-primary-container hover:underline">Crispy Namkeen</a>
+        <a href="#sweets" class="font-body text-body-md text-light-on-primary-container hover:underline">Traditional Sweets</a>
+        <a href="#gift-boxes" class="font-body text-body-md text-light-on-primary-container hover:underline">Gift Hampers</a>
+      </div>
+
+      <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+        <h3 class="font-title text-title-md text-light-on-primary-container">Gifting &amp; Bulk</h3>
+        <button type="button" data-act="bulk" class="text-left font-body text-body-md text-light-on-primary-container hover:underline">Corporate Gifting</button>
+        <button type="button" data-act="bulk" class="text-left font-body text-body-md text-light-on-primary-container hover:underline">Wedding Favors</button>
+        <button type="button" data-act="bulk" class="text-left font-body text-body-md text-light-on-primary-container hover:underline">Wholesale Inquiries</button>
+        <button type="button" data-act="dist" class="text-left font-body text-body-md text-light-on-primary-container hover:underline">Distributorship</button>
+      </div>
+
+      <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+        <h3 class="font-title text-title-md text-light-on-primary-container">Customer Care</h3>
+        <span class="font-body text-body-md text-light-on-primary-container">Freshness Guarantee</span>
+        <span class="font-body text-body-md text-light-on-primary-container">Pan-India Express Delivery</span>
+        <span class="font-body text-body-md text-light-on-primary-container">hello@dhartinamkeen.com</span>
+      </div>
+    </div>
+
+    <div class="max-w-6xl mx-auto px-gutter-lg pt-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+      <p class="font-body text-body-sm text-light-on-primary-container">
+        © 2026 Dharti Namkeen. All rights reserved.<br>Prototype with sample prices, ratings and delivery times. No real payment is taken.
+      </p>
+      <span class="px-gutter-md py-gutter-xs rounded-full bg-saffron-gold text-on-saffron-gold font-label text-label-sm">100% Pure Ghee • Zero Palm Oil</span>
+    </div>
+  </footer>
+
+  
+  <p id="toast" hidden role="status" class="fixed z-[60] bottom-24 sm:bottom-6 left-1/2 -translate-x-1/2 w-max max-w-[90vw] rounded-full bg-cocoa-brown text-crisp-white border-2 border-crisp-white shadow-lg px-gutter-lg py-gutter-md font-label text-label-lg"></p>
+
+  <button type="button" id="m-cart" data-act="cart" hidden class="sm:hidden fixed z-30 bottom-4 inset-x-4 min-h-[52px] px-gutter-lg rounded-full bg-cocoa-brown text-crisp-white border-2 border-crisp-white flex items-center justify-between font-label text-label-lg shadow-lg"><span id="m-cart-n"></span><span>View cart</span></button>
+  <!-- CART DRAWER -->
+  <div id="cart-drawer" data-layer hidden class="fixed inset-0 z-50 flex justify-end bg-cocoa-brown/50">
+    <div role="dialog" aria-modal="true" aria-label="Your cart" class="w-full max-w-md h-full bg-light-background p-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between pb-gutter-md border-b border-light-outline-variant"><h2 class="font-headline text-headline-md">Your Cart</h2><button type="button" data-act="close" data-close aria-label="Close cart" class="step"><span class="material-symbols-outlined" aria-hidden="true">close</span></button></div>
+      <div id="cart-items" class="flex-1 overflow-y-auto flex flex-col gap-gutter-md"></div>
+      <div id="cart-foot" class="pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-md">
+        <p id="cart-free" class="font-label text-label-lg"></p><div class="h-2 rounded-full bg-light-surface-container overflow-hidden"><div id="cart-bar" class="h-full rounded-full bg-saffron-gold"></div></div>
+        <div class="flex items-center justify-between"><span class="font-title text-title-md">Subtotal</span><span id="cart-total" class="font-headline text-title-lg text-light-primary-container tabular-nums"></span></div>
+        <a href="#checkout" data-act="close" class="btn-gold">Proceed to Checkout <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRODUCT WINDOW -->
+  <div id="product-modal" data-layer hidden class="fixed inset-0 z-50 flex items-center justify-center p-gutter-md bg-cocoa-brown/50">
+    <div role="dialog" aria-modal="true" aria-labelledby="pm-name" class="relative w-full max-w-3xl max-h-full overflow-y-auto rounded-2xl bg-light-background p-gutter-lg grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+      <button type="button" data-act="close" data-close aria-label="Close" class="step !absolute top-4 right-4 z-10"><span class="material-symbols-outlined" aria-hidden="true">close</span></button>
+      <div class="flex flex-col gap-gutter-sm"><img id="pm-main" alt="" class="w-full h-64 sm:h-80 object-cover rounded-xl"><div id="pm-thumbs" class="flex gap-gutter-sm"></div></div>
+      <div class="flex flex-col gap-gutter-md justify-center sm:pt-gutter-xl"><h2 id="pm-name" class="font-headline text-headline-md"></h2><p id="pm-meta" class="font-label text-label-lg text-light-primary-container"></p><p id="pm-desc" class="text-body-lg text-light-on-surface-variant"></p><div id="pm-step"></div><button type="button" id="pm-add" data-act="pmadd" class="btn-gold"></button></div>
+    </div>
+  </div>
+
+  <!-- BULK & GIFT ORDER WINDOW -->
+  <div id="bulk-modal" data-layer hidden class="fixed inset-0 z-50 flex items-center justify-center p-gutter-md bg-cocoa-brown/50">
+    <div role="dialog" aria-modal="true" aria-labelledby="bulk-h" class="w-full max-w-lg max-h-full overflow-y-auto rounded-2xl bg-light-background p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between gap-gutter-md"><h2 id="bulk-h" class="font-headline text-headline-md">Gift Boxes &amp; Bulk Orders</h2><button type="button" data-act="close" data-close aria-label="Close" class="step"><span class="material-symbols-outlined" aria-hidden="true">close</span></button></div>
+      <p class="text-body-md text-light-on-surface-variant">Ordering hampers for a wedding, Diwali, or corporate event? Tell us your quantity and we will send a custom quote within 2 hours.</p>
+      <form id="bulk-form" class="flex flex-col gap-gutter-md">
+        <label class="lbl">Your name or company<input id="bulk-name" required class="fld"></label>
+        <label class="lbl">Mobile number<input id="bulk-phone" type="tel" required pattern="(\+91|0)?\s?[6-9][0-9]{9}" title="10-digit mobile number" class="fld"></label>
+        <label class="lbl">Order for<select id="bulk-type" class="fld"><option>Corporate gifting</option><option>Wedding favours</option><option>Wholesale</option></select></label>
+        <label class="lbl">Number of boxes (min 10)<input id="bulk-qty" type="number" min="10" required class="fld"></label>
+        <button class="btn-red">Request Bulk Quote</button>
+      </form>
+      <p id="bulk-status" hidden role="status" class="font-label text-label-lg text-success"></p>
+    </div>
+  </div>
+
+  <!-- DISTRIBUTORSHIP WINDOW -->
+  <div id="dist-modal" data-layer hidden class="fixed inset-0 z-50 flex items-center justify-center p-gutter-md bg-cocoa-brown/50">
+    <div role="dialog" aria-modal="true" aria-labelledby="dist-h" class="w-full max-w-lg max-h-full overflow-y-auto rounded-2xl bg-light-background p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between gap-gutter-md"><h2 id="dist-h" class="font-headline text-headline-lg-mobile sm:text-headline-md">Become a Distributor</h2><button type="button" data-act="close" data-close aria-label="Close" class="step"><span class="material-symbols-outlined" aria-hidden="true">close</span></button></div>
+      <form id="dist-form" class="flex flex-col gap-gutter-md">
+        <p class="text-body-md text-light-on-surface-variant">Want to sell Dharti Namkeen in your area? Share a few details and our team will call you.</p>
+        <label class="lbl">Full name<input id="dist-name" required autocomplete="name" class="fld"></label>
+        <label class="lbl">Mobile number<input id="dist-phone" type="tel" required autocomplete="tel" pattern="(\+91|0)?\s?[6-9][0-9]{9}" title="10-digit mobile number" class="fld"></label>
+        <label class="lbl">City or area you want to cover<input id="dist-city" required class="fld"></label>
+        <label class="lbl">Your current business<select id="dist-type" class="fld"><option>FMCG or food distributor</option><option>Wholesaler</option><option>Retail shop</option><option>Other business</option><option>Starting new</option></select></label>
+        <label class="lbl">Message (optional)<textarea id="dist-msg" rows="2" maxlength="300" class="fld"></textarea></label>
+        <button class="btn-red">Send Request</button>
+      </form>
+      <p id="dist-status" hidden role="status" class="text-body-lg text-success break-words"></p>
+    </div>
+  </div>
+
+  <!-- OUR STORY WINDOW -->
+  <div id="story-modal" data-layer hidden class="fixed inset-0 z-50 flex items-center justify-center p-gutter-md bg-cocoa-brown/50">
+    <div role="dialog" aria-modal="true" aria-labelledby="story-h" class="relative w-full max-w-xl max-h-full overflow-y-auto rounded-2xl bg-light-background">
+      <button type="button" data-act="close" data-close aria-label="Close" class="step !absolute top-4 right-4"><span class="material-symbols-outlined" aria-hidden="true">close</span></button>
+      <img src="images/hero.webp" alt="" class="w-full h-56 object-cover">
+      <div class="p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-md text-body-lg text-light-on-surface-variant">
+        <h2 id="story-h" class="font-headline text-headline-md text-light-on-surface">From our kadhai to your chai time</h2>
+        <p>Every home has that one dabba that never stays full. We make the namkeen and mithai that go inside it.</p>
+        <p>Our sev and bhujia are fried in fresh groundnut oil. Our laddoo and other mithai are slow-cooked in pure desi ghee. We never use palm oil.</p>
+        <p>We make small batches every day, so what reaches you is fresh, whether it is one pack for the evening chai or hundreds of boxes for a wedding.</p>
+        <a href="#catalog" data-act="close" class="btn-gold self-start">Taste it yourself</a>
+      </div>
+    </div>
+  </div>
+
+<template id="promo-template"><article data-category="gifting" data-name="create your own custom gift box hamper" class="product-card group h-full rounded-xl bg-light-primary-container text-light-on-primary-container p-gutter-lg flex flex-col justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-md">
+            <div class="relative w-full h-36 rounded-lg overflow-hidden bg-light-primary">
+              <img src="images/hamper.webp" alt="Custom Dharti Namkeen festive gift hamper" class="w-full h-full object-cover transition-[opacity,transform] duration-surface-enter ease-surface-enter group-hover:opacity-0 group-hover:scale-95">
+              <img src="images/hamper-open.webp" alt="Open festive hamper bursting with sweets and snacks" class="absolute inset-0 w-full h-full object-cover opacity-0 scale-95 transition-[opacity,transform] duration-surface-enter ease-surface-enter group-hover:opacity-100 group-hover:scale-105 pointer-events-none">
+            </div>
+            <header class="flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-headline-md text-light-on-primary-container">Create Your Own.</h3>
+              <p class="font-body text-body-md text-light-on-primary-container">
+                Mix savory namkeen and pure-ghee mithai in a custom festive or corporate box.
+              </p>
+            </header>
+          </div>
+          <footer>
+            <a href="#gift-builder" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-saffron-gold text-on-saffron-gold font-label text-label-lg transition-colors duration-state-change hover:bg-crisp-white hover:text-on-crisp-white">
+              <span>Build Box • ₹899</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </footer>
+        </article></template>
+<script src="app.js"></script>
+
+</body></html>
